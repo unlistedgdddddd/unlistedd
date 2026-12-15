@@ -1,0 +1,60 @@
+{
+  "geode": "4.6.0",
+  "gd": {
+    "win": "2.2074",
+    "android": "2.2074",
+    "mac": "2.2074"
+  },
+  "id": "unlistedd.unlistedd",
+  "name": "unlistedd",
+  "version": "v0.1.0",
+  "developer": "unlistedd",
+  "description": "Free all-in-one toolkit: Frame Count, Auto Deco and Claude Gen (prompt-based level decoration).",
+  "settings": {
+    "frame-count": {
+      "type": "bool",
+      "name": "Frame Count overlay",
+      "description": "Show the click frame window overlay while playing.",
+      "default": true
+    },
+    "target-window": {
+      "type": "int",
+      "name": "Tight-click window (frames)",
+      "description": "Clicks with a gap at or below this many frames are highlighted orange.",
+      "default": 3,
+      "min": 1,
+      "max": 30
+    },
+    "deco-density": {
+      "type": "float",
+      "name": "Auto Deco density",
+      "default": 0.5,
+      "min": 0.05,
+      "max": 1.0
+    },
+    "deco-ids": {
+      "type": "string",
+      "name": "Deco object IDs",
+      "description": "Comma-separated object IDs Auto Deco / Claude Gen may place. Only use harmless, non-hazard objects.",
+      "default": "1,40"
+    },
+    "max-objects": {
+      "type": "int",
+      "name": "Max objects per run",
+      "default": 800,
+      "min": 50,
+      "max": 3000
+    },
+    "api-key": {
+      "type": "string",
+      "name": "Anthropic API key (Claude Gen)",
+      "description": "Stored locally in your Geode save data. Never share your save folder.",
+      "default": ""
+    },
+    "model": {
+      "type": "string",
+      "name": "Claude model",
+      "default": "claude-sonnet-5-5"
+    }
+  }
+}
